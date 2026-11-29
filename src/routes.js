@@ -18,6 +18,7 @@ import {
 const abs = (p) => `${SITE_URL}${p === '/' ? '/' : p}`;
 const ORG_ID = `${SITE_URL}/#organization`;
 const WEBSITE_ID = `${SITE_URL}/#website`;
+const LOGO_URL = `${SITE_URL}/assets/images/brand/esti-logo-960.png`;
 
 // ---------- JSON-LD builders ----------
 
@@ -27,7 +28,7 @@ const organization = {
   '@id': ORG_ID,
   name: SITE_NAME,
   url: SITE_URL,
-  logo: { '@type': 'ImageObject', url: `${SITE_URL}/favicon-512x512.png?v=2`, width: 512, height: 512 },
+  logo: { '@type': 'ImageObject', url: LOGO_URL, width: 960, height: 384 },
   image: [
     `${SITE_URL}/assets/images/og/about.jpg`,
     `${SITE_URL}/assets/images/og/contact.jpg`,
@@ -131,7 +132,7 @@ const productSchema = (p) => ({
   image: p.images.map((src) => `${SITE_URL}${webp(src)}`),
   category: p.category,
   url: abs(p.path),
-  brand: { '@type': 'Brand', name: SITE_NAME },
+  brand: { '@type': 'Brand', name: SITE_NAME, logo: LOGO_URL },
   manufacturer: { '@id': ORG_ID },
   additionalProperty: p.specs.map((s) => ({ '@type': 'PropertyValue', name: s.label, value: s.value })),
 });

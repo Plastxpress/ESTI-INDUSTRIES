@@ -1,4 +1,4 @@
-// Regenerates every site icon from the ESTI "E" emblem:
+// Regenerates every site icon from the "E" of the ESTI logo:
 //   node generate-favicons.cjs
 // Icons are the emblem centred on a solid white square with generous padding, so they
 // stay whole when Google / Android crop them into a circle or rounded square.
@@ -6,20 +6,13 @@ const sharp = require('sharp');
 const path = require('path');
 const fs = require('fs');
 
-const SRC = path.join(__dirname, 'public', 'assets', 'images', 'esti-logo-emblem.png');
+const SRC = path.join(__dirname, 'public', 'assets', 'images', 'brand', 'esti-logo-icon.png');
 const OUT = path.join(__dirname, 'public');
 const WHITE = { r: 255, g: 255, b: 255, alpha: 1 };
 
-// The emblem PNG has a faint white glow on its left edge: trim transparent/near-white
-// borders so only the blue mark remains.
+// The green "E" cut from the ESTI wordmark (transparent PNG made from the owner's logo).
 async function emblem() {
-  // Keep only the blue mark: any pixel that is not clearly blue (the grey/white glow) becomes white.
-  const { data, info } = await sharp(SRC).flatten({ background: WHITE }).raw().toBuffer({ resolveWithObject: true });
-  for (let i = 0; i < data.length; i += info.channels) {
-    const [r, g, b] = [data[i], data[i + 1], data[i + 2]];
-    if (b - Math.max(r, g) < 45) { data[i] = 255; data[i + 1] = 255; data[i + 2] = 255; }
-  }
-  return sharp(data, { raw: info }).trim({ background: '#ffffff', threshold: 10 }).png().toBuffer();
+  return sharp(SRC).trim({ threshold: 1 }).png().toBuffer();
 }
 
 // Emblem centred on white; `fill` = share of the canvas the emblem's longest side uses.

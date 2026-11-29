@@ -67,16 +67,7 @@ export default function Navbar({ path = '/' }) {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between gap-4">
             <a href="/" className="flex items-center gap-3 group shrink-0 py-1 -my-1" aria-label="ESTI Packaging Industry — Home">
-              <img src="/assets/images/webp/esti-logo-emblem-thumb.webp" alt="ESTI Packaging Industry Logo" width="44" height="44" fetchpriority="high" className="h-10 sm:h-11 w-auto object-contain transition-transform duration-300 group-hover:scale-105" />
-              <div className="flex flex-col">
-                <span className="text-xl sm:text-2xl font-black tracking-tight text-[#0a1240] font-display flex items-center gap-1 leading-none">
-                  ESTI <span className="text-blue-700">PACKAGING</span>
-                </span>
-                <span className="sr-only">Industry</span>
-                <div aria-hidden="true" className="flex justify-between w-full text-[9px] sm:text-[10.5px] uppercase text-slate-500 font-extrabold mt-1 leading-none">
-                  {'INDUSTRY'.split('').map((c, i) => <span key={i}>{c}</span>)}
-                </div>
-              </div>
+              <img src="/assets/images/brand/esti-logo.svg" alt="ESTI Packaging Industry" width="130" height="52" fetchpriority="high" className="h-11 sm:h-12 lg:h-[52px] w-auto transition-transform duration-300 group-hover:scale-105" />
             </a>
 
             <nav aria-label="Main" className="hidden lg:flex items-center min-w-0">

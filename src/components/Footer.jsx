@@ -36,37 +36,16 @@ export default function Footer({ roomy = false }) {
 
           {/* Brand & Overview */}
           <div className="space-y-4 lg:col-span-3">
-            <a href="/" className="flex items-center gap-3" aria-label="ESTI Packaging Industry — Home">
-              <div className="w-11 h-11 rounded-xl bg-white p-1.5 shadow-sm flex items-center justify-center shrink-0">
-                <img
-                  src="/assets/images/webp/esti-logo-emblem-thumb.webp"
-                  alt="ESTI Packaging Industry Emblem Logo"
-                  width="44"
-                  height="44"
-                  loading="lazy"
-                  decoding="async"
-                  className="w-full h-full object-contain"
-                />
-              </div>
-              <div className="flex flex-col">
-                <span className="text-xl font-extrabold text-white font-display flex items-center gap-1 leading-none">
-                  ESTI <span className="text-blue-400">PACKAGING</span>
-                </span>
-                <span className="sr-only">Industry</span>
-                <div
-                  aria-hidden="true"
-                  className="flex justify-between w-full text-[9px] uppercase text-slate-400 font-extrabold mt-1 select-none leading-none tracking-normal"
-                >
-                  <span>I</span>
-                  <span>N</span>
-                  <span>D</span>
-                  <span>U</span>
-                  <span>S</span>
-                  <span>T</span>
-                  <span>R</span>
-                  <span>Y</span>
-                </div>
-              </div>
+            <a href="/" className="inline-flex" aria-label="ESTI Packaging Industry — Home">
+              <img
+                src="/assets/images/brand/esti-logo-white.svg"
+                alt="ESTI Packaging Industry"
+                width="140"
+                height="56"
+                loading="lazy"
+                decoding="async"
+                className="h-14 w-auto"
+              />
             </a>
 
             <p className="text-sm text-slate-300 leading-relaxed">
