@@ -30,10 +30,10 @@ export default function PageHeader({ crumbs, title, eyebrow, h1Location, childre
         )}
         <h1 className={`${eyebrow ? 'mt-3' : 'mt-6'} font-grotesk text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-[-0.025em] leading-[1.02] text-ink max-w-4xl`}>
           {title}
-          {h1Location && (
-            <span className="mt-3 block font-sans text-sm sm:text-base font-bold uppercase tracking-[0.16em] text-kraft-700">{h1Location}</span>
-          )}
         </h1>
+        {h1Location && (
+          <p className="mt-3 font-sans text-sm sm:text-base font-bold uppercase tracking-[0.16em] text-kraft-700">{h1Location}</p>
+        )}
         {children}
       </div>
     </section>

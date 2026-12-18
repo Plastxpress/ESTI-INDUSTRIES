@@ -7,9 +7,11 @@ const CATALOG = [
     id: 'corrugated-boxes',
     title: 'Corrugated Boxes & Master Shipping Cartons',
     subtitle: 'High-Burst Strength 3-Ply, 5-Ply & 7-Ply Shipping Boxes',
-    image: '/assets/images/corrugated-custom-bicycle-box.png',
+    image: '/assets/images/esti-jumbo-boxes.jpg',
     images: [
+      '/assets/images/esti-jumbo-boxes.jpg',
       '/assets/images/corrugated-custom-bicycle-box.png',
+      '/assets/images/heavy-duty-machine-parts.jpg',
       '/assets/images/corrugated-box-line.png',
       '/assets/images/corrugated-box-dispatch.jpg',
       '/assets/images/corrugated-flute-profiles.jpeg',
@@ -18,7 +20,9 @@ const CATALOG = [
       '/assets/images/corrugated-flat-pallet-shipper.jpg'
     ],
     imageLabels: [
+      'Jumbo Boxes',
       'Custom Fitted Box',
+      'Heavy-Duty Boxes with Partitions',
       'Production Line',
       'Stacking & Dispatch',
       'Flute Profiles (A, C, B)',
@@ -26,6 +30,11 @@ const CATALOG = [
       'Heavy-Duty Shipper',
       'Flat Pallet Shipper'
     ],
+    // Alt text where it should say more than the caption above (index matches images).
+    imageAlts: {
+      0: 'Extra-large jumbo corrugated boxes made by ESTI Packaging Industry',
+      2: 'Heavy-duty corrugated boxes with partitions holding metal machine parts, on pallets and loaded for dispatch',
+    },
     extraDescription: [
       'Driven by engineering excellence, innovation, and advanced manufacturing, we develop packaging designed to meet the demanding performance, protection, and sustainability requirements of modern industries.',
       'Our capabilities extend from standard corrugated packaging to heavy-duty and engineered packaging systems, offering dependable strength, dimensional precision, and consistent quality.',

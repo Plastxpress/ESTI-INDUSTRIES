@@ -55,9 +55,9 @@ export default function Hero() {
             Over 30 Years of Box Manufacturing (Since 1995)
           </p>
 
-          <h1 className="mt-6 font-grotesk font-extrabold">
-            <span className="block text-sm sm:text-base font-bold uppercase tracking-[0.18em] text-kraft-300">Corrugated Box Manufacturer in Khopoli, Mumbai &amp; Pune</span>
-            <span className="mt-3 block text-[2.5rem] leading-[1.02] sm:text-6xl lg:text-[4.25rem] tracking-[-0.035em]">
+          <p className="mt-6 font-grotesk text-sm sm:text-base font-bold uppercase tracking-[0.18em] text-kraft-300">Corrugated Box Manufacturer in Khopoli, Mumbai &amp; Pune</p>
+          <h1 className="mt-3 font-grotesk font-extrabold">
+            <span className="block text-[2.5rem] leading-[1.02] sm:text-6xl lg:text-[4.25rem] tracking-[-0.035em]">
               Engineered Corrugated &amp; <br />
               <span className="text-kraft-300">Sustainable Packaging</span>
             </span>

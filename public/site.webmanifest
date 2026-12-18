@@ -4,7 +4,7 @@
   "description": "Manufacturer of custom corrugated boxes, heavy-duty pallet containers, and UN-certified export packaging since 1995.",
   "start_url": "/",
   "scope": "/",
-  "display": "standalone",
+  "display": "browser",
   "orientation": "portrait-primary",
   "background_color": "#ffffff",
   "theme_color": "#11161d",

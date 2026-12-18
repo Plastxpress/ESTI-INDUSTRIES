@@ -60,7 +60,7 @@ const imageXml = (src, title) =>
   `    <image:image>\n      <image:loc>${SITE}${webpPath(src)}</image:loc>\n      <image:title>${xmlEsc(title)}</image:title>\n    </image:image>`;
 const urls = ROUTES.map((r) => {
   let images = '';
-  if (r.product) images = r.product.images.map((src, i) => imageXml(src, i === 0 ? r.product.title : r.product.imageLabels[i])).join('\n');
+  if (r.product) images = r.product.images.map((src, i) => imageXml(src, r.product.imageAlts?.[i] || (i === 0 ? r.product.title : r.product.imageLabels[i]))).join('\n');
   if (r.path === '/about') images = PLANT_PHOTOS.map((ph) => imageXml(ph.src, `${ph.caption} at the ESTI Packaging plant`)).join('\n');
   return `  <url>\n    <loc>${SITE}${r.path}</loc>\n    <lastmod>${today}</lastmod>\n    <priority>${r.path === '/' ? '1.0' : r.product ? '0.9' : '0.7'}</priority>\n${images ? images + '\n' : ''}  </url>`;
 });

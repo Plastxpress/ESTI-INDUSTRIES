@@ -16,7 +16,7 @@ export default function ProductTile({ p, specs = 2, headingLevel = 3, showQuote 
       <div className="relative aspect-[4/3] sm:aspect-[5/4] bg-paper overflow-hidden">
         <Img
           src={p.image}
-          alt={p.title}
+          alt={p.imageAlts?.[0] || p.title}
           sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw"
           className="absolute inset-0 w-full h-full object-contain p-3 sm:p-6 transition-transform duration-500 ease-out group-hover:scale-[1.06]"
         />

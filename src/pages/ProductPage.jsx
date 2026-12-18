@@ -70,8 +70,8 @@ export default function ProductPage({ product: p }) {
               <p className="text-xs font-bold uppercase tracking-[0.2em] text-kraft-700">{p.category}</p>
               <h1 className="mt-3 font-grotesk text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold tracking-[-0.02em] leading-[1.05] text-ink">
                 {p.title}
-                <span className="mt-2 block font-sans text-sm sm:text-base font-bold uppercase tracking-[0.16em] text-kraft-700">{p.h1Location}</span>
               </h1>
+              <p className="mt-2 font-sans text-sm sm:text-base font-bold uppercase tracking-[0.16em] text-kraft-700">{p.h1Location}</p>
               <p className="mt-3 text-base sm:text-lg font-medium text-ink-soft">{p.subtitle}</p>
 
               <dl className="mt-7 grid grid-cols-1 gap-px rounded-2xl overflow-hidden border border-line bg-line">

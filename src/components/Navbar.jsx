@@ -84,7 +84,7 @@ export default function Navbar({ path = '/' }) {
                         {PRODUCTS.map((p) => (
                           <a key={p.id} href={p.path} className="group/item flex items-center gap-3 rounded-2xl p-2.5 hover:bg-paper transition-colors">
                             <span className="w-16 h-16 shrink-0 rounded-xl bg-paper border border-line flex items-center justify-center overflow-hidden">
-                              <Img src={p.image} alt="" size="thumb" className="max-w-full max-h-full object-contain transition-transform duration-300 group-hover/item:scale-110" />
+                              <Img src={p.image} alt={p.imageAlts?.[0] || p.title} size="thumb" className="max-w-full max-h-full object-contain transition-transform duration-300 group-hover/item:scale-110" />
                             </span>
                             <span className="min-w-0">
                               <span className="block text-sm font-bold text-ink leading-snug">{p.navLabel}</span>
@@ -138,7 +138,7 @@ export default function Navbar({ path = '/' }) {
                 <li key={p.id}>
                   <a href={p.path} className="flex items-center gap-3 min-h-12 px-3 rounded-xl text-base font-semibold text-ink hover:bg-paper">
                     <span className="w-10 h-10 rounded-lg bg-paper border border-line flex items-center justify-center shrink-0">
-                      <Img src={p.image} alt="" size="thumb" className="max-w-full max-h-full object-contain" />
+                      <Img src={p.image} alt={p.imageAlts?.[0] || p.title} size="thumb" className="max-w-full max-h-full object-contain" />
                     </span>
                     {p.navLabel}
                   </a>

@@ -12,7 +12,7 @@ export default function Gallery({ product, tall = false }) {
         <Img
           key={images[active]}
           src={images[active]}
-          alt={active === 0 ? product.title : labels[active]}
+          alt={product.imageAlts?.[active] || (active === 0 ? product.title : labels[active])}
           eager={active === 0}
           sizes="(min-width: 1024px) 640px, 100vw"
           className="max-w-full max-h-full w-auto h-auto object-contain"
@@ -38,7 +38,7 @@ export default function Gallery({ product, tall = false }) {
                 active === i ? 'border-kraft-700 ring-2 ring-kraft-500/30' : 'border-line hover:border-slate-400'
               }`}
             >
-              <Img src={src} alt={labels[i]} size="thumb" className="w-full h-full object-contain" />
+              <Img src={src} alt={product.imageAlts?.[i] || labels[i]} size="thumb" className="w-full h-full object-contain" />
             </button>
           ))}
         </div>
